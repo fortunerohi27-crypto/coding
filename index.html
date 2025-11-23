@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF‑8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Conf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="background">
+        <img src="logo-full.svg" alt="" class="par">
+        <div class="ticket-text">
+            <p>Your Journey to Coding Conf</p>
+            <p>2025 Starts Here!</p>
+        </div>
+        <div class="sop">
+            secure your spots at next year's biggest coding conference
+        </div>
+    </header>
+
+    <main>
+        <form id="ticket-form" class="form">
+            <div class="form-group avatar-upload">
+                <div class="avatar-preview-wrapper">
+                    <input type="file" id="avatar" name="avatar" accept="image/*" style="display: none;">
+                    <span class="avatar-placeholder">Click or drop image here</span>
+                    <img id="avatar-preview" src="" alt="Avatar Preview" />
+                </div>
+                <div class="info"><img src="icon-info.svg" alt="">upload your photo (jpg or png, max size 50.00kb)</div>
+            </div>
+
+            <div class="form-group">
+                <label for="fname" class="for">Full Name</label><br>
+                <input type="text" id="fname" name="fname" placeholder="" required><br>
+            </div>
+
+            <div class="form-group">
+                <label for="eaddress" class="for">Email Address</label><br>
+                <input type="email" id="eaddress" name="eaddress" placeholder="email@example.com" required><br>
+            </div>
+
+            <div class="form-group">
+                <label for="username" class="for">Github Username</label><br>
+                <input type="text" id="username" name="username" placeholder="@yourusername" required><br>
+            </div>
+
+            <button type="submit" class="submit">Generate My Ticket</button>
+        </form>
+
+
+        <section id="ticket" class="ticket hidden">
+            <div class="ticket-card">
+
+                <div class="ticket-avatar-box">
+                    <img id="ticket-avatar" alt="Avatar">
+                </div>
+
+                <h2 id="ticket-name"></h2>
+                <p id="ticket-email"></p>
+
+            </div>
+        </section>
+
+
+        <section id="success" class="success-screen hidden">
+            <div class="success-card">
+
+                <img src="logo-full.svg" class="success-logo" />
+
+                <h1>
+                    Congrats, <span id="success-name"></span>!
+                </h1>
+
+                <p class="success-sub">
+                    Your ticket is ready.
+                </p>
+
+                <p class="success-info">
+                    We've emailed your ticket to <br>
+                    <span id="success-email"></span><br>
+                    and will send updates as we get closer to the event.
+                </p>
+
+                <div class="ticket-preview">
+                    <img id="success-avatar" alt="">
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <script src="idk.js"></script>
+</body>
+
+</html>
